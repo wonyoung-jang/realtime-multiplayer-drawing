@@ -3,3 +3,4 @@ node_modules/
 node_modules/*
 server/db.sqlite
 package-lock.json
+assets/__main__.py.lprof
